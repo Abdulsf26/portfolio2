@@ -1,0 +1,24 @@
+.logo {
+  display: block;
+  height: 40px;
+}
+
+.logo img {
+  display: block;
+  height: 40px;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.dark {
+  display: none !important;
+}
+
+:global([data-theme="dark"]) .light {
+  display: none !important;
+}
+
+:global([data-theme="dark"]) .dark {
+  display: block !important;
+}

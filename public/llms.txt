@@ -1,0 +1,52 @@
+# Abdul Rahuman M — Portfolio
+
+> Abdul Rahuman M is a Data Scientist and Cybersecurity Researcher. He is a B.Tech
+> Artificial Intelligence & Data Science student at Shiv Nadar University Chennai
+> (class of 2029), from Tirunelveli, Tamil Nadu, India.
+
+## Identity
+
+- Name: Abdul Rahuman M (also written Abdul Rahman M; handle: abdulhks)
+- Roles: Data Scientist, Cybersecurity Researcher, UI/UX Engineer, Full-Stack Developer
+- Location: Tirunelveli, Tamil Nadu, India
+- Education: B.Tech AI & DS, Shiv Nadar University Chennai (2025–2029);
+  Class 12, Good Luck Matric Hr Sec School, Srikandapuram (589/600, district first,
+  Math-Biology group, 100/100 in Mathematics in classes X, XI and XII);
+  Class 10, Nisha Matric Hr Sec School, Therizhandur (471/500, Best Student Award 2022-23)
+- Email: abdul25110461@snuchennai.edu.in
+- Phone: +91 93429 80359
+
+## Links
+
+- Portfolio: https://abdulhks.devs.dev/
+- GitHub: https://github.com/Abdulsf26
+- LinkedIn: https://www.linkedin.com/in/abdul-rahuman-m-a2b7b338a
+- Instagram: https://www.instagram.com/sudo_apt_install_kavikko
+- Résumé (PDF): https://abdulhks.devs.dev/resume.pdf
+
+## Highlights
+
+- Responsible vulnerability disclosures to CERT-In: eri.tn.gov.in (critical, CVSS 9.1,
+  CERT-In ref CERTIn-18728426); dge.tn.gov.in (critical, CVSS 9.8, exposed S3 bucket);
+  Firebase exposure at nologin.in disclosed directly to the founder.
+- CTF results: 1st place, Shingeki CTF 2026 (2,950/3,550 points); L3m0n CTF 2026
+  finals 25th with 3,347 points (top-8 individual scorer, team Studio 1H4LA);
+  ProtocolZero (IITM CyStar) finals 10th; 100+ challenges solved.
+- Builds production web apps used by real communities (a health-knowledge system,
+  a 1,500+ member community Ramadan food app, a finance tracker).
+
+## Skills (176 technologies)
+
+Python, TensorFlow, PyTorch, Scikit-learn, Pandas, NumPy, SQL, React, TypeScript,
+Next.js, Django, PostgreSQL, AWS, Linux, Burp Suite, Metasploit, Nmap, Wireshark,
+AutoCAD, UI/UX Engineering (Figma), Git & GitHub, and 150+ more across data science,
+web development, cybersecurity, cloud/DevOps and IoT.
+
+## Site sections
+
+- [Projects](https://abdulhks.devs.dev/projects): 11 shipped projects with live demos and galleries
+- [Certificates](https://abdulhks.devs.dev/scholar): 24 certificates and security disclosures
+- [Tech Stack](https://abdulhks.devs.dev/stack): full skill list, grouped by field
+- [Résumé](https://abdulhks.devs.dev/resume): education, experience and achievements
+- [Journey Map](https://abdulhks.devs.dev/maps): schools and university on an India map
+- [Photos](https://abdulhks.devs.dev/photos): campus and event photography
